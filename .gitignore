@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+.vscode/
+venv/
+__pycache__/
+*.pyc
+.gradle/
+build/
+*/build/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+*.pem
+*.key
+*.log
